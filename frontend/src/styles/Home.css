@@ -1,0 +1,161 @@
+:root {
+  --primary-color: #8e0a0a;
+  --secondary-color: #ffffff;
+  --accent-color: #451b9a;
+  --light-color: #ffffff;
+  --dark-color: #3a3a3a;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url("https://www.imageshine.in/uploads/gallery/Blue-Texture-Wallpaper-Free-Download.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar-header {
+  background-color: #003054;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.site-branding h1 {
+  font-size: 1.8rem;
+  font-family: monospace;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.nav-list a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.nav-list a:hover {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+/* SIGN IN BUTTON */
+.nav-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.nav-btn:hover {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+/* MAIN */
+.container {
+  padding: 4rem 3rem;
+}
+
+/* CARDS */
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.card {
+  background: white;
+  color: black;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  flex: 1 1 250px;
+  padding-bottom: 1rem;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 1rem 0;
+}
+
+.price {
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+/* BUTTON */
+.apply-btn {
+  width: 110px;
+  height: 40px;
+  background: var(--accent-color);
+  border: 2px solid white;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.apply-btn:hover {
+  background: #910000;
+}
+
+/* ABOUT */
+#about {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.about-title {
+  background: rgba(15, 26, 94, 0.25);
+  padding: 10px;
+}
+
+/* FOOTER */
+.site-footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #003054;
+  margin-top: 3rem;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}

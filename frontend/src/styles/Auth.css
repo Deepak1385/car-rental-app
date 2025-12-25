@@ -1,0 +1,89 @@
+/* ===== AUTH PAGES ONLY ===== */
+
+.auth-page {
+  min-height: 100vh;
+
+  /* 🔹 LOCAL BACKGROUND IMAGE */
+  background-image: url("/images/login.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+
+  position: relative;
+}
+
+/* 🔹 Dark overlay for readability */
+.auth-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+/* Header */
+.auth-page .main-header {
+  position: absolute;
+  top: 30px;
+  width: 100%;
+  text-align: center;
+  z-index: 2;
+}
+
+.auth-page .brand-title {
+  margin: 0;
+  font-size: 30px;
+  letter-spacing: 2px;
+  font-family: "Lobster", sans-serif;
+  color: black;
+}
+
+/* Card */
+.auth-page .auth-container {
+  position: relative;
+  z-index: 2;
+
+  background: black;
+  width: 340px;
+  padding: 2rem;
+  border-radius: 20px;
+  text-align: center;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.auth-page h2 {
+  margin-bottom: 1.2rem;
+  text-transform: uppercase;
+}
+
+.auth-page input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 2px solid black;
+}
+
+.auth-page button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.auth-page a {
+  color: blue;
+  font-weight: bold;
+  cursor: pointer;
+}

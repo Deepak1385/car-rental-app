@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-image: url("https://www.imageshine.in/uploads/gallery/Blue-Texture-Wallpaper-Free-Download.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+/* PAGE WRAPPER */
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* NAVBAR */
+.navbar-header {
+  background-color: #003054;
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  padding: 16px 32px;
+}
+
+.site-branding h1 {
+  margin: 0;
+  font-family: monospace;
+}
+
+/* CONTENT */
+.container {
+  padding: 60px 20px;
+  flex: 1;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* FORM */
+.book-form {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  color: black;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.book-form p {
+  margin-bottom: 15px;
+}
+
+.book-form input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: #451b9a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #910000;
+}
+
+/* FOOTER */
+.site-footer {
+  background-color: #003054;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+  .container {
+    padding: 40px 16px;
+  }
+
+  .book-form {
+    padding: 20px;
+  }
+}
